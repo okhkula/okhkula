@@ -11,10 +11,10 @@ I like taking an idea all the way through: from messy data to a trained model, o
 | Project | What it does | Built with |
 |---------|--------------|------------|
 | 🚗 [**CarGPT**](https://github.com/okhkula/CarGPT) · [live demo](https://cargpt-zeta.vercel.app) | AI car assistant for beginner drivers, with photo questions and maintenance reminders | JavaScript, Node.js, Gemini |
-| 👁️ [**Retinal OCT classification**](https://github.com/okhkula/Multiclass-Classification-Under-Class-Imbalance-Using-OCTMNIST) | CNN that sorts eye scans into four classes under heavy class imbalance | PyTorch |
-| 🌍 [**Global air pollution**](https://github.com/okhkula/Global-Air-Pollution-Data-Integration-and-Analysis-) | Data pipeline and PM2.5 trends for 200 countries, 1990–2023 | pandas, scikit-learn |
+| 👁️ [**Retinal OCT classification**](https://github.com/okhkula/octmnist-classification) | CNN that sorts eye scans into four classes under heavy class imbalance | PyTorch |
+| 🌍 [**Global air pollution**](https://github.com/okhkula/global-air-pollution-analysis) | Data pipeline and PM2.5 trends for 200 countries, 1990–2023 | pandas, scikit-learn |
 | 📱 [**SMS spam detection**](https://github.com/okhkula/SMS-Spam-Detection-) | Neural network with 97.8% test accuracy | TensorFlow, Keras |
-| 📊 [**Insurance claim risk**](https://github.com/okhkula/Machine-Learning---Project---Predicting-Insurance-Claim-Risk-Using-Machine-Learning-Algorithms-) | Claim prediction with SHAP explanations | XGBoost, SHAP |
+| 📊 [**Insurance claim risk**](https://github.com/okhkula/insurance-claim-risk-prediction) | Claim prediction with SHAP explanations | XGBoost, SHAP |
 | 💳 [**Loan default prediction**](https://github.com/okhkula/Loan-Default-Prediction-) | Six models compared on 148,000+ loan applications | LightGBM, CatBoost |
 
 🏆 **1st place, DoF Applied Thinking Challenge 2026** with [HisabMate](https://hisabmate-prototype.vercel.app), an AI CFO for first-time founders in the UAE. I was the Technical Lead.
@@ -32,4 +32,4 @@ I like taking an idea all the way through: from messy data to a trained model, o
 
 ## 📚 Coursework
 
-[Machine learning](https://github.com/okhkula/Machine-Learning---labs-) · [AI fundamentals](https://github.com/okhkula/AI-Fundamental-course---lab-sheets-) · [Operating systems](https://github.com/okhkula/Operating-System---Lab-Sheets-) · [Networking](https://github.com/okhkula/Fund.-of-data-comm.-and-network) · [OOP in Java](https://github.com/okhkula/Object-Oriented-Programming---Lab-Sheets) · [Data analytics in Python](https://github.com/okhkula/PDA1---Programming-for-data-analytics-1---Lab-sheets-)
+[Machine learning](https://github.com/okhkula/Machine-Learning---labs-) · [AI fundamentals](https://github.com/okhkula/AI-Fundamental-lab) · [Operating systems](https://github.com/okhkula/Operating-System--labs) · [Networking](https://github.com/okhkula/networking-labs) · [OOP in Java](https://github.com/okhkula/java-oop-labs) · [Data analytics in Python](https://github.com/okhkula/python-data-analytics-labs)
